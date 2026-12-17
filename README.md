@@ -1,6 +1,8 @@
 # R-CES — checkpoint-level decidability benchmark and evidence-sufficiency scoring
 
-[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.23829886.svg)](https://doi.org/10.5281/zenodo.23829886)
+[ACML 2026 paper on OpenReview](https://openreview.net/forum?id=Zz3q8aIfA3) ·
+[Supplement](https://github.com/Trilives/R-CES/releases/tag/v1.0.2-acml2026) ·
+[Software and results on Zenodo](https://doi.org/10.5281/zenodo.23829886)
 
 Code and data for *When Is an Image Enough? A Checkpoint-Level Decidability
 Benchmark and Rule-Conditioned Evidence-Sufficiency Analysis for Visual Compliance*
@@ -23,11 +25,10 @@ configurations, hashes and table mapping. For photograph acquisition and crop
 generation, see [DATA_AVAILABILITY.md](DATA_AVAILABILITY.md); for fixed model
 snapshots and hardware/software, see [ENVIRONMENT.md](ENVIRONMENT.md).
 
-The manuscript PDF, LaTeX source and supplementary ZIP are attached to
-[GitHub releases](https://github.com/Trilives/R-CES/releases), alongside
-`SHA256SUMS` for checking the three downloads. [CHANGELOG.md](CHANGELOG.md)
-records repository changes; the release tag below identifies the fixed
-repository snapshot.
+Each [GitHub release](https://github.com/Trilives/R-CES/releases) includes
+`rces_acml2026_supplement.zip` and `SHA256SUMS`. Download both files from the
+same release and run `sha256sum -c SHA256SUMS` in the download directory.
+See the [changelog](CHANGELOG.md) for version details.
 
 ## Benchmark at a glance
 
@@ -129,9 +130,10 @@ codebook.md          authoritative Stage-1 annotation manual
 Set up with [ENVIRONMENT.md](ENVIRONMENT.md); obtain photographs as described in
 [DATA_AVAILABILITY.md](DATA_AVAILABILITY.md) and pinned weights with
 `RCES_MODEL_ACTION=download uv run --locked python experiments/data/download_models.py`.
-The results archive verifies the original numbers independently of public pixels. Every paper float is mapped
-to its command and artifact in [experiments/README.md](experiments/README.md),
-including the separate manuscript-source build for the illustrative figures.
+The archived scores let you verify the original results without downloading images.
+The [analysis guide](experiments/README.md#paper-analyses-10-seeds) lists the
+scripts and files for each table and Figure 3. Figures 1 and 2
+appear in the [paper](https://openreview.net/forum?id=Zz3q8aIfA3).
 
 ```bash
 ENV="RCES_VISION_ENCODER=siglip2_512 RCES_INCLUDE_CROP_AUG=1 RCES_DETERMINISTIC=1 \
@@ -179,6 +181,9 @@ but live in two physical files so the baseline can never contaminate gold.
 
 ## Citation
 
+Please cite the [ACML 2026 paper](https://openreview.net/forum?id=Zz3q8aIfA3)
+when using R-CES.
+
 Software and results archive, version `v1.0.2-acml2026`:
 [10.5281/zenodo.23829886](https://doi.org/10.5281/zenodo.23829886).
 [GitHub release](https://github.com/Trilives/R-CES/releases/tag/v1.0.2-acml2026).
@@ -193,7 +198,8 @@ Software and results archive, version `v1.0.2-acml2026`:
   series    = {Proceedings of Machine Learning Research},
   publisher = {PMLR},
   volume    = {353},
-  year      = {2026}
+  year      = {2026},
+  url       = {https://openreview.net/forum?id=Zz3q8aIfA3}
 }
 ```
 

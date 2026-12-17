@@ -1,17 +1,20 @@
 # Changes
 
+## Paper and supplement access — 2026-12-17
+
+- The [ACML 2026 paper](https://openreview.net/forum?id=Zz3q8aIfA3) is linked
+  from the README, citation metadata and GitHub releases.
+- Each release now hosts the original supplementary ZIP and a checksum for
+  that ZIP. The release tags and Zenodo software archives are unchanged.
+
 ## v1.0.2-acml2026 — final camera-ready polish — 2026-10-31
 
 - Match the submitted Figure 3 layout: one shared legend, readable text, distinct
   line styles and complete endpoint markers. Reliability bins, scores and result
   values are unchanged.
-- Describe the aggregate as a sufficiency ranking score and link the manuscript
-  packages, checksums and change history from the README.
-- Attach the final camera-ready PDF, LaTeX source, supplement and checksums.
-  The PDF and source link this version's Zenodo archive; the supplement includes
-  the current version metadata, DOI and documentation. Bibliographic links and
-  local editorial refinements are included; experimental scores and paper table
-  values are unchanged.
+- Describe the aggregate as a sufficiency ranking score.
+- Update the supplementary documentation and version metadata to include
+  the Zenodo DOI for this release.
 
 ## Evidence-review completion — 2026-10-31
 

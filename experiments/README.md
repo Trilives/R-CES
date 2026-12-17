@@ -359,18 +359,11 @@ UV_CACHE_DIR=/tmp/uv-cache uv run python <script>
 Table scripts in this table are relative to `experiments/`, except `tmp/compute_iaa.py`,
 which is relative to the repository root. For Fig 3, install the plotting dependency
 for that command: `uv run --with matplotlib python experiments/figures/make_figures.py`.
-Figs 1 and 2 are an explanatory drawing and annotated photograph in the separate
-`rces_acml2026_source.zip` manuscript source archive. Render them with the official
-main document (TeX Live and latexmk required):
 
-```bash
-unzip rces_acml2026_source.zip
-cd rces_acml2026_source
-latexmk -pdf rces_acml2026.tex
-```
-
-These two figures are illustrative, without single-seed numerical results. Operating-point risks are descriptive per-seed
-results; no pooled Wilson interval or deployment-risk guarantee is reported.
+Figures 1 and 2 in the [paper](https://openreview.net/forum?id=Zz3q8aIfA3)
+are an explanatory drawing and an annotated photograph. Neither reports
+single-seed results. We report operating-point risks for each seed. We do
+not pool Wilson intervals or claim a deployment-risk guarantee.
 
 The within-stratum estimator lives only in `src/stratified.py`. It computes AUROC per seed and
 then averages. Each bootstrap replicate resamples seeds and one shared set of

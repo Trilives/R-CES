@@ -24,6 +24,7 @@ keywords:
   - benchmark
 preferred-citation:
   type: conference-paper
+  url: "https://openreview.net/forum?id=Zz3q8aIfA3"
   title: "When Is an Image Enough? A Checkpoint-Level Decidability Benchmark and Rule-Conditioned Evidence-Sufficiency Analysis for Visual Compliance"
   authors:
     - family-names: Jiang
